@@ -1,7 +1,47 @@
-*.exe
+# ==========================
+# Build Artifacts
+# ==========================
+build/
+cmake-build-*/
+
 *.o
 *.obj
+*.exe
 *.out
+
+# ==========================
+# CMake
+# ==========================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# ==========================
+# Generated Files
+# ==========================
+index.txt
+
+# ==========================
+# IDE Files
+# ==========================
 .vscode/
-.idea/
-build/
+.vs/
+
+# Dev-C++
+*.layout
+*.dev
+
+# ==========================
+# Logs & Temporary Files
+# ==========================
+*.log
+*.tmp
+*.temp
+
+# ==========================
+# Operating System Files
+# ==========================
+.DS_Store
+Thumbs.db

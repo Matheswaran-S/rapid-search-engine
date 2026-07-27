@@ -20,13 +20,12 @@ int main() {
 
     while (true) {
 
-        cout << "\nSearch word (type exit to quit): ";
+        cout << "\nSearch (:quit to exit): ";
 
         string word;
-        cin >> word;
+        getline(cin >> ws, word);
 
-        if (word == "exit")
-            break;
+        if(word == ":quit") break;
 
         auto start = high_resolution_clock::now();
 
@@ -41,6 +40,7 @@ int main() {
              << duration.count()
              << " us\n";
     }
-
+    cout << "\n";
+    engine.printCacheStats();
     return 0;
 }
